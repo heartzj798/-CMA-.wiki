@@ -1,1 +1,2 @@
-![说的](https://github.com/heartzj798/-CMA-/blob/master/Interface/9FW5%7EXB7%24WR%7D3D64%5DUY0%7E(O.png)Welcome to the -CMA- wiki!
+# Welcome to the -CMA- wiki!
+![人员管理活动图](https://raw.githubusercontent.com/heartzj798/-CMA-/master/activity/3.1.12.png)
